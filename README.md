@@ -1,4 +1,4 @@
-# Aneecia Clarke | cybersecurity-portfolio
+# Aneecia Clarke | Cybersecurity Portfolio
 I'm a cybersecurity student at Florida International University, graduating December 2027. I'm CompTIA Security+ certified and interested in identity and access management (IAM), threat detection, and GRC.
 
 ## Projects
