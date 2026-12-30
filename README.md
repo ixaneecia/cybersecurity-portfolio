@@ -1,11 +1,15 @@
 # Aneecia Clarke | Cybersecurity Portfolio
-I'm a cybersecurity student at Florida International University, graduating December 2027. I'm CompTIA Security+ certified and interested in identity and access management (IAM), threat detection, and GRC.
+
+I'm a cybersecurity student at Florida International University, graduating December 2027. I'm CompTIA Security+ certified and interested in IAM, threat detection, and GRC.
 
 ## Projects
 
-### Azure Honeypot and SIEM Lab (in progress)
-I set up a Windows server in Microsoft Azure, opened it to the internet on purpose, and used Microsoft Sentinel to record and map real login attacks.
+### Azure Honeypot Lab
 
-**Tools:** Microsoft Azure, Microsoft Sentinel, Log Analytics, KQL
+I put a Windows server on the internet on purpose to see who would try to get in, and I used Microsoft Sentinel to track the attacks. In about six and a half days it got 62,955 failed logins from 93 IP addresses in 26 countries. I found no successful logins.
 
-Full report coming January 2027.
+![Map of where the attacks came from](attack-map.png)
+
+[Read the full report](AzureHoneypot.pdf)
+
+Tools: Microsoft Azure, Microsoft Sentinel, Log Analytics, KQL
